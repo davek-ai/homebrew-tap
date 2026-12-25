@@ -1,0 +1,32 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Ruby / Bundler / Homebrew
+*.gem
+*.rbc
+.bundle/
+vendor/bundle/
+coverage/
+tmp/
+log/
+*.log
+
+# Local archives / bottles
+*.tar.gz
+*.tgz
+*.zip
+*.bottle.*
+
+# Environment / local secrets
+.env
+.env.*
