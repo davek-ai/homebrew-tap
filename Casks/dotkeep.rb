@@ -1,6 +1,6 @@
 cask "dotkeep" do
-  version "1.0.0"
-  sha256 "0ad8784c5b094d8324d244fd49946ba4a824f50da20b728a48f5c6302cb30716"
+  version "1.0.1"
+  sha256 "8f0a860f8ba56c7dc5716d49d41c2368a5307db5d927ef1b33bc54462ac214ed"
 
   url "https://github.com/davek-ai/dotkeep-releases/releases/download/v#{version}/DotKeep-#{version}.zip"
   name "DotKeep"
